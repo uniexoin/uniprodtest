@@ -15,8 +15,6 @@ export interface User {
   kycStatus?: 'pending' | 'approved' | 'rejected' | 'none';
   businessName?: string;
   serviceType?: string;
-  pageTakenDown?: boolean;
-  sessionId?: string;
 }
 
 export interface AuthState {

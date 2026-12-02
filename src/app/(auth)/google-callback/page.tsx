@@ -67,6 +67,10 @@ export default function GoogleCallbackPage() {
           email: data.profile.email,
           role: data.profile.role,
           authProvider: 'google',
+          avatar: data.profile.avatar || '',
+          universityId: data.profile.universityId || '',
+          location: data.profile.location || '',
+          businessName: data.profile.businessName || '',
           serviceType: data.profile.serviceType,
           phone: data.profile.phone,
           kycStatus: data.profile.kycStatus
